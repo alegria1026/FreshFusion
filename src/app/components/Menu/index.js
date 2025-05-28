@@ -26,6 +26,8 @@ function Menu() {
         <Link href="/" className={styles.navLink}>Inicio</Link>
         <Link href="/us" className={styles.navLink}>Nosotros</Link>
         <Link href="/product" className={styles.navLink}>Productos</Link>
+        <Link href="/app" className={styles.navLink}>Aplicación</Link>
+        <Link href="/podcast" className={styles.navLink}>Podcast</Link>
         <Link href="/magazine" className={styles.navLink}>Revista</Link>
       </div>
     </nav>
