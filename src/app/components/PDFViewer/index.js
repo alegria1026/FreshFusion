@@ -5,7 +5,7 @@ import styles from './PDFViewer.module.css';
 
 const PDFViewer = () => {
   // URL original de Google Drive
-  const googleDriveUrl = "https://drive.google.com/file/d/1cOM95P0lwB6TvkPKhARV2HCB4y4rvsf5/view?usp=sharing";
+  const googleDriveUrl = "https://drive.google.com/file/d/1Boy2Fh_IAIWLACzp55psyByVYQJf0cI8/view?usp=sharing";
   
   // Obtener el ID del archivo de la URL
   const fileId = googleDriveUrl.split('/d/')[1].split('/')[0];
