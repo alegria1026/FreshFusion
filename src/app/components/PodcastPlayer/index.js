@@ -82,7 +82,7 @@ function PodcastPlayer() {
           <div className={styles.audioPlayer}>
             <audio
               ref={audioRef}
-              src="/podcast-episode-1.mp3"
+              src="/podcast-episode-1.MP3"
               onEnded={() => setIsPlaying(false)}
             />
             
